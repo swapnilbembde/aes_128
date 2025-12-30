@@ -1,0 +1,342 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/128/AES_src
+T_opt
+!s110 1764238953
+V8>dOf1c5>n@YLK^JfT;hF3
+Z1 04 6 4 work AES_TB fast 0
+=1-e86a64a04f66-69282668-2d0-14c
+Z2 o-quiet -auto_acc_if_foreign -work work +acc
+Z3 tCvgOpt 0
+n@_opt
+Z4 OL;O;2020.4;71
+R0
+T_opt1
+!s110 1764229486
+V54lP<ga4e_`d<;FR]=mSR3
+R1
+=3-e86a64a04f66-6928016d-330-2884
+R2
+R3
+n@_opt1
+R4
+R0
+T_opt2
+!s110 1764153455
+VUnC?<f7TFU_X@5YEc2;mR3
+R1
+=1-e86a64a04f66-6926d86f-f7-2190
+o-quiet -auto_acc_if_foreign -work work
+R3
+n@_opt2
+R4
+R0
+vAES_TB
+Z5 !s110 1764239577
+!i10b 1
+!s100 CAAFNIBh4>1Si8NCzoF=D1
+Z6 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ij:TT6TcCT6]WBi0dc<IC50
+Z7 dC:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/5/256/AES_src
+w1764238946
+8aes_tb.v
+Faes_tb.v
+!i122 699
+L0 3 103
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z10 !s108 1764239577.000000
+!s107 aes_tb.v|
+!s90 -reportprogress|300|-work|work|aes_tb.v|
+!i113 0
+Z11 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+n@a@e@s_@t@b
+vaescipher
+R5
+!i10b 1
+!s100 WoFG]K]7THkQ>Ai;1>B`L3
+R6
+I@Ro9j2GDjU68KfS5;zj;o2
+R7
+Z12 w1764238768
+8src/aescipher.v
+Fsrc/aescipher.v
+!i122 698
+L0 3 35
+R8
+R9
+r1
+!s85 0
+31
+R10
+!s107 src/aescipher.v|
+!s90 -reportprogress|300|-work|work|src/aescipher.v|
+!i113 0
+R11
+R3
+vg
+!s110 1764137907
+!i10b 1
+!s100 j4I17h2:C=VGj=<HLRzHC3
+R6
+IjMiSiW[^QlgI_fCnULHlV2
+Z13 dC:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src
+w1764137034
+8C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/g_function.v
+FC:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/g_function.v
+!i122 449
+L0 3 55
+R8
+R9
+r1
+!s85 0
+31
+Z14 !s108 1764137907.000000
+!s107 C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/g_function.v|
+!s90 -F=C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/128/AES_src/vlog.opt|-F=|-reportprogress|300|-work|work|C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/g_function.v|
+!i113 0
+R11
+R3
+vh
+!s110 1764137908
+!i10b 1
+!s100 ?642cN0CYCE1HdCC;kf3N2
+R6
+Izn2E;6@bz1^YEI25;mSD>0
+R13
+w1764129803
+8C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/H_function.v
+FC:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/H_function.v
+!i122 450
+L0 3 25
+R8
+R9
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/H_function.v|
+!s90 -F=C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/128/AES_src/vlog.opt|-F=|-reportprogress|300|-work|work|C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/256/AES_src/src/H_function.v|
+!i113 0
+R11
+R3
+vKeyGeneration
+Z15 !s110 1764239576
+!i10b 1
+!s100 zKT3Z<GX]2?i;;4I6biWE3
+R6
+InN3<@Zeeh1T6?4fhIb4Dz2
+R7
+R12
+8src/KeyGeneration.v
+Fsrc/KeyGeneration.v
+!i122 691
+L0 3 70
+R8
+R9
+r1
+!s85 0
+31
+Z16 !s108 1764239576.000000
+!s107 src/KeyGeneration.v|
+!s90 -reportprogress|300|-work|work|src/KeyGeneration.v|
+!i113 0
+R11
+R3
+n@key@generation
+vmixcolumn
+R15
+!i10b 1
+!s100 M3GRRF=zPNd8^9b3ANQi22
+R6
+I6[^5[lX_g7b[Haf9Y`m;c2
+R7
+R12
+8src/mixcolumn.v
+Fsrc/mixcolumn.v
+!i122 692
+L0 3 41
+R8
+R9
+r1
+!s85 0
+31
+R16
+!s107 src/mixcolumn.v|
+!s90 -reportprogress|300|-work|work|src/mixcolumn.v|
+!i113 0
+R11
+R3
+vrnd
+R5
+!i10b 1
+!s100 WbF?NG0XjCnn:lc2@LW7z1
+R6
+Ie<i9Vn3n5XdMcn:L_8kk90
+R7
+R12
+Z17 8src/rounds.v
+Z18 Fsrc/rounds.v
+!i122 696
+L0 3 18
+R8
+R9
+r1
+!s85 0
+31
+R10
+Z19 !s107 src/rounds.v|
+!s90 -reportprogress|300|-work|work|src/rounds.v|
+!i113 0
+R11
+R3
+vrndlast
+R5
+!i10b 1
+!s100 G`m6=4i;G^UieoJCSW0PM1
+R6
+IQaI:P?i?HNj>T38D4]kj`3
+R7
+R12
+Z20 8src/rounndlast.v
+Z21 Fsrc/rounndlast.v
+!i122 697
+L0 3 16
+R8
+R9
+r1
+!s85 0
+31
+R10
+Z22 !s107 src/rounndlast.v|
+!s90 -reportprogress|300|-work|work|src/rounndlast.v|
+!i113 0
+R11
+R3
+vrounds
+Z23 !s110 1764130248
+!i10b 1
+!s100 7`KaLm<@l0l7WodP72Sg61
+R6
+IhS?VnImLk`[OeUgSTGLV;0
+R13
+Z24 w1763545259
+R17
+R18
+!i122 121
+L0 3 17
+R8
+R9
+r1
+!s85 0
+31
+Z25 !s108 1764130248.000000
+R19
+!s90 -F=C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/128/AES_src/vlog.opt|-F=|-reportprogress|300|-work|work|src/rounds.v|
+!i113 0
+R11
+R3
+vrounndlast
+R23
+!i10b 1
+!s100 =9U:]TPXgSZIY2kX^Ak>E1
+R6
+IM?P4eP58Gf:d[=On`fefC3
+R13
+R24
+R20
+R21
+!i122 122
+L0 3 15
+R8
+R9
+r1
+!s85 0
+31
+R25
+R22
+!s90 -F=C:/Users/Lenovo/Desktop/daneshgah/term7/DSD/HW/5/128/AES_src/vlog.opt|-F=|-reportprogress|300|-work|work|src/rounndlast.v|
+!i113 0
+R11
+R3
+vsbox
+R15
+!i10b 1
+!s100 31goOILcCRYN8OI>WJd1f2
+R6
+I;4o:LaCoj_FRzFfJR]MYc1
+R7
+R12
+8src/sbox.v
+Fsrc/sbox.v
+!i122 693
+L0 3 269
+R8
+R9
+r1
+!s85 0
+31
+R16
+!s107 src/sbox.v|
+!s90 -reportprogress|300|-work|work|src/sbox.v|
+!i113 0
+R11
+R3
+vshiftrow
+R15
+!i10b 1
+!s100 5h9keJl];mC_c5HZnd^mY2
+R6
+I2PBNI1h1b>g]]b3SceXzD2
+R7
+R12
+8src/shiftrow.v
+Fsrc/shiftrow.v
+!i122 694
+L0 3 27
+R8
+R9
+r1
+!s85 0
+31
+R16
+!s107 src/shiftrow.v|
+!s90 -reportprogress|300|-work|work|src/shiftrow.v|
+!i113 0
+R11
+R3
+vsubbytes
+R15
+!i10b 1
+!s100 Olbbe?hkMF0C2Af3bDf`:3
+R6
+Ik@MaZJWi[4imVkoER^6Rj1
+R7
+R12
+8src/subbytes.v
+Fsrc/subbytes.v
+!i122 695
+L0 3 26
+R8
+R9
+r1
+!s85 0
+31
+R16
+!s107 src/subbytes.v|
+!s90 -reportprogress|300|-work|work|src/subbytes.v|
+!i113 0
+R11
+R3
